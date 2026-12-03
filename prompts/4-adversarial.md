@@ -1,0 +1,2 @@
+Act as a hostile peer reviewer. Here is my design: compare attendance at 6 schools that chose a 4-day week with 6 that did not, before and after 2023, using difference-in-differences.
+List the 5 strongest criticisms, ranked by severity, and for each give one concrete fix.
